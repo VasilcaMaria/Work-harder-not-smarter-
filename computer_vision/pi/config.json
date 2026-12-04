@@ -13,7 +13,7 @@
     "left_in2": 5,
     "left_ena": 13,
     "right_in3": 6,
-    "right_in4": 26,
+    "right_in4": 16,
     "right_enb": 19,
     "swap_left_right": false,
     "invert_left": false,

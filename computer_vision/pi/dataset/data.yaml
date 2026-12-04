@@ -1,0 +1,11 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+  0: benzinarie
+  1: dreapta
+  2: fulger
+  3: giratoriu
+  4: stanga
