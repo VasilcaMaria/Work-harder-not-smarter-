@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
-| Date         : Fri Dec  4 15:40:10 2026
+| Date         : Fri Dec  4 16:01:31 2026
 | Host         : DESKTOP-6UKQ6RB running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file main_control_sets_placed.rpt
 | Design       : main
@@ -27,7 +27,7 @@ Table of Contents
 |    Minimum number of control sets                        |     3 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |    14 |
+| Unused register locations in slices containing registers |    11 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -59,10 +59,10 @@ Table of Contents
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | No           | No                    | No                     |               0 |            0 |
-| No           | No                    | Yes                    |              42 |           12 |
+| No           | No                    | Yes                    |              45 |           14 |
 | No           | Yes                   | No                     |               0 |            0 |
 | Yes          | No                    | No                     |               0 |            0 |
-| Yes          | No                    | Yes                    |              16 |            6 |
+| Yes          | No                    | Yes                    |              16 |            5 |
 | Yes          | Yes                   | No                     |               0 |            0 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
@@ -74,8 +74,8 @@ Table of Contents
 |       Clock Signal       |   Enable Signal   | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
 +--------------------------+-------------------+------------------+------------------+----------------+--------------+
 |  clock_gen/inst/clk_out1 | sem_ctrl/sec_tick | sem_ctrl/rst     |                2 |              6 |         3.00 |
-|  clock_gen/inst/clk_out1 | vga_ctrl/v_cnt[0] | sem_ctrl/rst     |                4 |             10 |         2.50 |
-|  clock_gen/inst/clk_out1 |                   | sem_ctrl/rst     |               12 |             42 |         3.50 |
+|  clock_gen/inst/clk_out1 | vga_ctrl/v_cnt[0] | sem_ctrl/rst     |                3 |             10 |         3.33 |
+|  clock_gen/inst/clk_out1 |                   | sem_ctrl/rst     |               14 |             45 |         3.21 |
 +--------------------------+-------------------+------------------+------------------+----------------+--------------+
 
 

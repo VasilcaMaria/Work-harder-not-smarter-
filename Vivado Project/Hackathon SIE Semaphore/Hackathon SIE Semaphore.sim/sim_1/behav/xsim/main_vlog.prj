@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "../../../../Hackathon SIE Semaphore.ip_user_files/ipstatic" \
+"../../../../Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_clk_wiz.v" \
+"../../../../Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.v" \
+"../../../../Hackathon SIE Semaphore.srcs/sources_1/new/VGA_SYNC.v" \
+"../../../../Hackathon SIE Semaphore.srcs/sources_1/new/semaphore_fsm.v" \
+
+sv xil_defaultlib  --include "../../../../../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "../../../../Hackathon SIE Semaphore.ip_user_files/ipstatic" \
+"../../../../Hackathon SIE Semaphore.srcs/sources_1/new/main.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
