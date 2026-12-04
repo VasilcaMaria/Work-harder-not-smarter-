@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
-| Date             : Fri Dec  4 20:51:46 2026
+| Date             : Fri Dec  4 21:06:24 2026
 | Host             : DESKTOP-6UKQ6RB running 64-bit major release  (build 9200)
 | Command          : report_power -file main_power_routed.rpt -pb main_power_summary_routed.pb -rpx main_power_routed.rpx
 | Design           : main
@@ -30,7 +30,7 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.205        |
+| Total On-Chip Power (W)  | 0.206        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
 | Dynamic (W)              | 0.108        |
@@ -53,16 +53,16 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |    <0.001 |        5 |       --- |             --- |
-| Slice Logic    |    <0.001 |      344 |       --- |             --- |
-|   LUT as Logic |    <0.001 |      154 |     63400 |            0.24 |
+| Slice Logic    |    <0.001 |      387 |       --- |             --- |
+|   LUT as Logic |    <0.001 |      182 |     63400 |            0.29 |
 |   Register     |    <0.001 |      128 |    126800 |            0.10 |
 |   CARRY4       |    <0.001 |       11 |     15850 |            0.07 |
 |   Others       |     0.000 |       11 |       --- |             --- |
-| Signals        |    <0.001 |      262 |       --- |             --- |
+| Signals        |    <0.001 |      302 |       --- |             --- |
 | MMCM           |     0.106 |        1 |         6 |           16.67 |
 | I/O            |     0.001 |       21 |       210 |           10.00 |
 | Static Power   |     0.097 |          |           |                 |
-| Total          |     0.205 |          |           |                 |
+| Total          |     0.206 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 

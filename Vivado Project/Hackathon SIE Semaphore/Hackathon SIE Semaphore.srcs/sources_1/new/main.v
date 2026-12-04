@@ -64,7 +64,6 @@ module main (
             send_req          <= 1'b0;
             msg_type          <= 2'd3;
         end else begin
-            
             if (BTNU)
                 manual_mode <= 1'b0;
             else if (BTND)
@@ -75,22 +74,18 @@ module main (
                 manual_state <= 2'd1;
             else if (BTNR)
                 manual_state <= 2'd2;
-            
             prev_manual_mode  <= manual_mode;
             prev_manual_state <= manual_state;
-            
             send_req <= 1'b0;
             if (manual_mode) begin
-                
                 if (!prev_manual_mode || (manual_state != prev_manual_state)) begin
                     send_req <= 1'b1;
                     msg_type <= manual_state; 
                 end
             end else begin
-                
                 if (prev_manual_mode || sec_updated) begin
                     send_req <= 1'b1;
-                    msg_type <= 2'd3; 
+                    msg_type <= 2'd3;         
                 end
             end
         end
@@ -122,10 +117,29 @@ module main (
         .tx_busy  (tx_busy)
     );
     
+    wire tens_on, ones_on;
+    seven_seg_vga draw_tens (
+        .pixel_x  (pixel_x),
+        .pixel_y  (pixel_y),
+        .box_x    (11'd690),
+        .box_y    (10'd20),
+        .digit    (tens_digit),
+        .pixel_on (tens_on)
+    );
+    seven_seg_vga draw_ones (
+        .pixel_x  (pixel_x),
+        .pixel_y  (pixel_y),
+        .box_x    (11'd740),
+        .box_y    (10'd20),
+        .digit    (ones_digit),
+        .pixel_on (ones_on)
+    );
+    wire show_counter = !manual_mode && (tens_on || ones_on);
+    
     wire [1:0] active_state = manual_mode ? manual_state : auto_state;
     reg [11:0] rgb;
     always @(*) begin
-        if (!video_on)
+        if (!video_on || show_counter)
             rgb = 12'h000;
         else case (active_state)
             2'd0:    rgb = 12'hF00; 

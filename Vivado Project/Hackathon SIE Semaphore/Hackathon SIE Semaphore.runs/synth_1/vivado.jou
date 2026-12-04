@@ -3,8 +3,8 @@
 # SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
 # IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
 # SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
-# Start of session at: Fri Dec  4 20:50:22 2026
-# Process ID         : 6180
+# Start of session at: Fri Dec  4 21:05:07 2026
+# Process ID         : 20964
 # Current directory  : C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1
 # Command line       : vivado.exe -log main.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source main.tcl
 # Log file           : C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/main.vds
@@ -19,6 +19,6 @@
 # Host memory        : 33463 MB
 # Swap memory        : 2147 MB
 # Total Virtual      : 35611 MB
-# Available Virtual  : 18448 MB
+# Available Virtual  : 16408 MB
 #-----------------------------------------------------------
 source main.tcl -notrace
