@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/kozmy410/Documents/AMD_Vivado/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1'
+HD_PWD='C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

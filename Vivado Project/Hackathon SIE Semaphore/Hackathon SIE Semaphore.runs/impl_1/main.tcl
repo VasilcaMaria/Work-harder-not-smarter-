@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/Users/kozmy410/Documents/AMD_Vivado/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/impl_1/main.tcl"
+  variable script "C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/impl_1/main.tcl"
   variable category "vivado_impl"
 }
 
@@ -104,6 +104,7 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
+  set_param tcl.statsThreshold 360
   set_param general.usePosixSpawnForFork 1
   set_param chipscope.maxJobs 3
   set_param xicom.use_bs_reader 1
@@ -114,14 +115,16 @@ OPTRACE "create in-memory project" START { }
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property parent.project_path {C:/Users/kozmy410/Documents/AMD_Vivado/Hackathon SIE Semaphore/Hackathon SIE Semaphore.xpr} [current_project]
-  set_property ip_output_repo {{C:/Users/kozmy410/Documents/AMD_Vivado/Hackathon SIE Semaphore/Hackathon SIE Semaphore.cache/ip}} [current_project]
+  set_property parent.project_path {C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.xpr} [current_project]
+  set_property ip_output_repo {{C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.cache/ip}} [current_project]
   set_property ip_cache_permissions {read write} [current_project]
+  set_property XPM_LIBRARIES XPM_CDC [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet {{C:/Users/kozmy410/Documents/AMD_Vivado/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/main.dcp}}
+  add_files -quiet {{C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/main.dcp}}
+  read_ip -quiet {{c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}
 OPTRACE "read constraints: implementation" START { }
-  read_xdc {{C:/Users/kozmy410/Documents/AMD_Vivado/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc}}
+  read_xdc {{C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc}}
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }
@@ -287,6 +290,7 @@ set rc [catch {
   create_msg_db write_bitstream.pb
 OPTRACE "read constraints: write_bitstream" START { }
 OPTRACE "read constraints: write_bitstream" END { }
+  set_property XPM_LIBRARIES XPM_CDC [current_project]
   catch { write_mem_info -force -no_partial_mmi main.mmi }
 OPTRACE "write_bitstream setup" END { }
 OPTRACE "write_bitstream" START { }
