@@ -1,0 +1,102 @@
+{
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "rotate_180": true,
+    "swap_rb": false,
+    "use_usb": false,
+    "usb_index": 0
+  },
+  "motors": {
+    "driver": "l298n",
+    "left_in1": 25,
+    "left_in2": 5,
+    "left_ena": 13,
+    "right_in3": 6,
+    "right_in4": 26,
+    "right_enb": 19,
+    "swap_left_right": false,
+    "invert_left": false,
+    "invert_right": false,
+    "left_trim": 1.0,
+    "right_trim": 1.0,
+    "pwm_min_move": 16.0,
+    "max_pwm_step": 22.0,
+    "pwm_freq": 1000
+  },
+  "ir": {
+    "enabled": true,
+    "use_ir_primary": true,
+    "left_pin": 17,
+    "center_pin": 27,
+    "right_pin": 22,
+    "black_is_high": true,
+    "pull_up": false
+  },
+  "ultrasonic": {
+    "enabled": true,
+    "trig_pin": 24,
+    "echo_pin": 23,
+    "stop_cm": 18.0,
+    "clear_cm": 24.0,
+    "max_distance_cm": 200.0,
+    "sample_hz": 18.0,
+    "mode": "stop",
+    "avoid_turn_ms": 420,
+    "avoid_forward_ms": 650,
+    "avoid_pwm": 38.0
+  },
+  "vision": {
+    "thresh_black": 65,
+    "max_rb_diff": 32,
+    "y_near": 0.86,
+    "y_mid": 0.70,
+    "y_far": 0.52,
+    "band_height_px": 28,
+    "min_contour_area": 80,
+    "track_window_half": 0.45,
+    "wide_corner_px": 185,
+    "green_min_area_ratio": 0.015,
+    "green_confirm_frames": 3
+  },
+  "signs": {
+    "model_dir": "best_ncnn_model",
+    "imgsz": 320,
+    "conf_thr": 0.42,
+    "iou_thr": 0.45,
+    "num_threads": 4,
+    "vote_window": 5,
+    "vote_min": 3,
+    "prepare_min_box_h": 42,
+    "trigger_min_box_h": 55,
+    "digit_min_score": 0.45
+  },
+  "control": {
+    "kp_base": 62.0,
+    "kd_base": 20.0,
+    "w_far_normal": 0.22,
+    "v_max": 68.0,
+    "v_slow": 26.0,
+    "v_boost": 95.0,
+    "k_curve": 48.0,
+    "k_err": 24.0,
+    "advance_ms": 110,
+    "advance_pwm": 24.0,
+    "pivot_pwm_fast": 44.0,
+    "pivot_pwm_slow": 26.0,
+    "pivot_min_ms": 260,
+    "max_pivot_ms": 2000,
+    "corner_confirm_frames": 2,
+    "corner_cooldown_ms": 400,
+    "pending_sign_timeout_s": 6.0,
+    "refuel_stop_s": 2.0,
+    "boost_max_s": 4.0,
+    "giratoriu_cooldown_s": 1.8,
+    "giratoriu_default_laps": 4,
+    "giratoriu_full_laps": false
+  },
+  "web": {
+    "port": 5000,
+    "jpeg_quality": 75
+  }
+}
