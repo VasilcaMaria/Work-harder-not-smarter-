@@ -1,0 +1,4 @@
+Running: xsim.dir/simbuttons_behav/xsimk.exe -simmode gui -wdb simbuttons_behav.wdb -simrunnum 0 -socket 53179
+Design successfully loaded
+Design Loading Memory Usage: 28472 KB (Peak: 28472 KB)
+Design Loading CPU Usage: 124 ms
