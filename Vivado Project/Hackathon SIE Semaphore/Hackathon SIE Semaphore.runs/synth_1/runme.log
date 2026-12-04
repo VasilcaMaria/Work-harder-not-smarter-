@@ -9,8 +9,8 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
 # IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
 # SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
-# Start of session at: Fri Dec  4 15:10:20 2026
-# Process ID         : 27076
+# Start of session at: Fri Dec  4 15:39:11 2026
+# Process ID         : 24324
 # Current directory  : C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1
 # Command line       : vivado.exe -log main.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source main.tcl
 # Log file           : C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/main.vds
@@ -25,14 +25,14 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # Host memory        : 33463 MB
 # Swap memory        : 2147 MB
 # Total Virtual      : 35611 MB
-# Available Virtual  : 14136 MB
+# Available Virtual  : 13925 MB
 #-----------------------------------------------------------
 
 ****** Vivado v2026.2 (64-bit)
   **** SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
   **** IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
   **** SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
-  **** Start of session at: Fri Dec  4 15:10:20 2026
+  **** Start of session at: Fri Dec  4 15:39:11 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -42,59 +42,61 @@ Starting synth_design
 Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
 INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
 INFO: [Device 21-403] Loading part xc7a100tcsg324-1
-INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 869.203 ; gain = 198.109 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 868.020 ; gain = 196.207 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Designutils 20-5008] Incremental synthesis strategy default
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 27636
+INFO: [Synth 8-7075] Helper process launched with PID 3236
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1467.012 ; gain = 592.152
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1465.777 ; gain = 593.523
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'main' [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/main.v:3]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/.Xil/Vivado-27076-DESKTOP-6UKQ6RB/realtime/clk_wiz_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/.Xil/Vivado-27076-DESKTOP-6UKQ6RB/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'main' [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/main.v:2]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/.Xil/Vivado-24324-DESKTOP-6UKQ6RB/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/.Xil/Vivado-24324-DESKTOP-6UKQ6RB/realtime/clk_wiz_0_stub.v:6]
 INFO: [Synth 8-6157] synthesizing module 'VGA_SYNC' [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/VGA_SYNC.v:2]
 INFO: [Synth 8-6155] done synthesizing module 'VGA_SYNC' (0#1) [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/VGA_SYNC.v:2]
-INFO: [Synth 8-6155] done synthesizing module 'main' (0#1) [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/main.v:3]
+INFO: [Synth 8-6157] synthesizing module 'semaphore_fsm' [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/semaphore_fsm.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'semaphore_fsm' (0#1) [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/semaphore_fsm.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'main' (0#1) [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/main.v:2]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1590.855 ; gain = 715.996
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1589.039 ; gain = 716.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1590.855 ; gain = 715.996
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1589.039 ; gain = 716.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1590.855 ; gain = 715.996
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1589.039 ; gain = 716.785
 ---------------------------------------------------------------------------------
-INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1590.855 ; gain = 721.652 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1590.855 ; gain = 721.652 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1589.039 ; gain = 721.020 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1589.039 ; gain = 721.020 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1590.855 ; gain = 0.000
-INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1590.855 ; gain = 919.762 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.644 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1589.039 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1589.039 ; gain = 917.227 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.647 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-570] Preparing netlist for logic optimization
-INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.855 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1589.039 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 
 Processing XDC Constraints
 Initializing timing engine
 Parsing XDC File [c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'clock_gen'
 Finished Parsing XDC File [c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'clock_gen'
-INFO: [Netlist 29-5289] Parse XDC File c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.128 . Memory (MB): peak = 1619.676 ; gain = 0.281 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1619.676 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.140 . Memory (MB): peak = 1611.852 ; gain = 0.367 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1611.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Parsing XDC File [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc]
 WARNING: [Vivado 12-584] No ports matched 'SW[0]'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:13]
 WARNING: [Vivado 12-584] No ports matched 'SW[1]'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:14]
@@ -129,44 +131,56 @@ WARNING: [Vivado 12-584] No ports matched 'LED[13]'. [C:/Users/kozmy410/Document
 WARNING: [Vivado 12-584] No ports matched 'LED[14]'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:45]
 WARNING: [Vivado 12-584] No ports matched 'LED[15]'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:46]
 WARNING: [Vivado 12-584] No ports matched 'BTNU'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:79]
+WARNING: [Vivado 12-584] No ports matched 'BTNL'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:80]
+WARNING: [Vivado 12-584] No ports matched 'BTNR'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:81]
 WARNING: [Vivado 12-584] No ports matched 'BTND'. [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc:82]
 Finished Parsing XDC File [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc]
-INFO: [Netlist 29-5289] Parse XDC File C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 1619.676 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 1611.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/main_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Nexys-A7-100T-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/main_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/main_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1619.676 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.114 . Memory (MB): peak = 1620.801 ; gain = 1.125 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1620.801 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1611.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.112 . Memory (MB): peak = 1615.410 ; gain = 3.559 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1615.410 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Completed Processing XDC Constraints
 
-INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1620.801 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.257 . Memory (MB): peak = 1620.801 ; gain = 29.945 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1620.801 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1620.801 ; gain = 0.000
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1615.410 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.266 . Memory (MB): peak = 1615.410 ; gain = 26.371 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1615.410 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1615.410 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1622.305 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1622.305 ; gain = 0.000
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1616.863 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1616.863 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1622.305 ; gain = 747.445
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1616.863 ; gain = 744.609
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a100tcsg324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1622.305 ; gain = 747.445
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1616.863 ; gain = 744.609
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1622.305 ; gain = 747.445
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1616.863 ; gain = 744.609
 ---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'semaphore_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+               STATE_RED |                              001 |                               00
+            STATE_YELLOW |                              010 |                               01
+                  iSTATE |                              100 |                               10
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'semaphore_fsm'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1622.305 ; gain = 747.445
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1616.863 ; gain = 744.609
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -175,10 +189,17 @@ Detailed RTL Component Info :
 +---Adders : 
 	   2 Input   11 Bit       Adders := 1     
 	   2 Input   10 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 1     
 +---Registers : 
 	               11 Bit    Registers := 1     
 	               10 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
 	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input   12 Bit        Muxes := 2     
+	   3 Input    6 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -194,26 +215,30 @@ Finished Part Resource Summary
 ---------------------------------------------------------------------------------
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design main has port VGA_B[3] driven by constant 0
+WARNING: [Synth 8-3917] design main has port VGA_B[2] driven by constant 0
+WARNING: [Synth 8-3917] design main has port VGA_B[1] driven by constant 0
+WARNING: [Synth 8-3917] design main has port VGA_B[0] driven by constant 0
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1684.457 ; gain = 809.598
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1679.379 ; gain = 807.125
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1819.559 ; gain = 944.699
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1821.148 ; gain = 948.895
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1849.383 ; gain = 974.523
+Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1854.363 ; gain = 982.109
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1849.383 ; gain = 974.523
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1854.363 ; gain = 982.109
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -231,37 +256,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -279,61 +304,65 @@ Report Cell Usage:
 |      |Cell    |Count |
 +------+--------+------+
 |1     |clk_wiz |     1|
-|2     |LUT1    |     3|
-|3     |LUT2    |     5|
-|4     |LUT3    |     5|
-|5     |LUT4    |     4|
-|6     |LUT5    |    12|
-|7     |LUT6    |    14|
-|8     |FDCE    |    23|
-|9     |IBUF    |     3|
-|10    |OBUF    |    14|
+|2     |CARRY4  |     7|
+|3     |LUT1    |     2|
+|4     |LUT2    |    22|
+|5     |LUT3    |     7|
+|6     |LUT4    |    21|
+|7     |LUT5    |    12|
+|8     |LUT6    |    12|
+|9     |FDCE    |    53|
+|10    |FDPE    |     5|
+|11    |IBUF    |     1|
+|12    |OBUF    |    14|
 +------+--------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:17 . Memory (MB): peak = 2114.711 ; gain = 1208.402
-Synthesis Optimization Complete : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2114.711 ; gain = 1239.852
-INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2114.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:17 . Memory (MB): peak = 2117.785 ; gain = 1217.707
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2117.785 ; gain = 1245.531
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2117.785 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-571] Translating synthesized netlist
-INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 2123.844 ; gain = 9.133 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 2123.844 ; gain = 9.133 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2123.844 ; gain = 0.000
-INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.057 . Memory (MB): peak = 2123.844 ; gain = 9.133 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.646 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 2127.023 ; gain = 9.238 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2127.023 ; gain = 9.238 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2127.023 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 7 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.055 . Memory (MB): peak = 2127.023 ; gain = 9.238 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.634 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-570] Preparing netlist for logic optimization
-INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2123.844 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.339 . Memory (MB): peak = 2127.500 ; gain = 3.656 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.023 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.331 . Memory (MB): peak = 2130.613 ; gain = 3.590 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2130.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.382 . Memory (MB): peak = 2127.500 ; gain = 3.656 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.500 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.500 ; gain = 0.000
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 2130.648 ; gain = 0.035 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.372 . Memory (MB): peak = 2130.648 ; gain = 3.625 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2130.648 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2130.648 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete | Checksum: 4cc0f72f
+Synth Design complete | Checksum: d86cfd35
 INFO: [Common 17-83] Releasing license: Vivado_Synthesis
-74 Infos, 35 Warnings, 0 Critical Warnings and 0 Errors encountered.
+80 Infos, 41 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
 INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2127.500 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2130.648 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.runs/synth_1/main.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file main_utilization_synth.rpt -pb main_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 15:10:52 2026...
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 15:39:42 2026...

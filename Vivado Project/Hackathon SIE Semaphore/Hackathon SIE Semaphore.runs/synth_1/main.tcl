@@ -76,7 +76,10 @@ set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_verilog -library xil_defaultlib -sv {{C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/main.v}}
-read_verilog -library xil_defaultlib {{C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/VGA_SYNC.v}}
+read_verilog -library xil_defaultlib {
+  {C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/VGA_SYNC.v}
+  {C:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/new/semaphore_fsm.v}
+}
 read_ip -quiet {{c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}
 set_property used_in_implementation false [get_files -all {{c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc}}]
 set_property used_in_implementation false [get_files -all {{c:/Users/kozmy410/Documents/GitHub/Work-harder-not-smarter-/Vivado Project/Hackathon SIE Semaphore/Hackathon SIE Semaphore.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc}}]

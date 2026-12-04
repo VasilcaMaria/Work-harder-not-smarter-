@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
-| Date         : Fri Dec  4 15:11:38 2026
+| Date         : Fri Dec  4 15:40:29 2026
 | Host         : DESKTOP-6UKQ6RB running 64-bit major release  (build 9200)
 | Command      : report_methodology -file main_methodology_drc_routed.rpt -pb main_methodology_drc_routed.pb -rpx main_methodology_drc_routed.rpx
 | Design       : main
@@ -23,12 +23,25 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max checks: <unlimited>
-             Checks found: 0
-+------+----------+-------------+--------+
-| Rule | Severity | Description | Checks |
-+------+----------+-------------+--------+
-+------+----------+-------------+--------+
+             Checks found: 1
++---------+----------+------------------------------+--------+
+| Rule    | Severity | Description                  | Checks |
++---------+----------+------------------------------+--------+
+| LUTAR-1 | Warning  | LUT drives async reset alert | 1      |
++---------+----------+------------------------------+--------+
 
 2. REPORT DETAILS
 -----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell sem_ctrl/FSM_onehot_state[2]_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) sem_ctrl/FSM_onehot_state_reg[0]/PRE, sem_ctrl/FSM_onehot_state_reg[1]/CLR,
+sem_ctrl/FSM_onehot_state_reg[2]/CLR, sem_ctrl/sec_cnt_reg[0]/CLR,
+sem_ctrl/sec_cnt_reg[10]/CLR, sem_ctrl/sec_cnt_reg[11]/CLR,
+sem_ctrl/sec_cnt_reg[12]/CLR, sem_ctrl/sec_cnt_reg[13]/CLR,
+sem_ctrl/sec_cnt_reg[14]/CLR, sem_ctrl/sec_cnt_reg[15]/CLR,
+sem_ctrl/sec_cnt_reg[16]/CLR, sem_ctrl/sec_cnt_reg[17]/CLR,
+sem_ctrl/sec_cnt_reg[18]/CLR, sem_ctrl/sec_cnt_reg[19]/CLR,
+sem_ctrl/sec_cnt_reg[1]/CLR (the first 15 of 58 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
 
