@@ -18,3 +18,13 @@
     <Process Command="vivado.bat" Owner="kozmy410" Host="DESKTOP-6UKQ6RB" Pid="23116" HostCore="12" HostMemory="033463758848">
     </Process>
 </ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="kozmy410" Host="DESKTOP-6UKQ6RB" Pid="15384" HostCore="12" HostMemory="033463758848">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="kozmy410" Host="DESKTOP-6UKQ6RB" Pid="27236" HostCore="12" HostMemory="033463758848">
+    </Process>
+</ProcessHandle>
